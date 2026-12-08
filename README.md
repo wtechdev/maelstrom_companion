@@ -38,19 +38,13 @@ flutter test                  # esegui test
 
 ## Documentazione
 
-La documentazione tecnica e funzionale è in [`docs/`](docs/README.md):
+La documentazione è in [`docs/`](docs/README.md) (indice per ruolo e attività in [`docs/INDEX.md`](docs/INDEX.md)):
 
-| Documento | Contenuto |
-|-----------|-----------|
-| [architettura.md](docs/architettura.md) | Struttura progetto, routing, state management, pattern |
-| [autenticazione.md](docs/autenticazione.md) | Login, salvataggio credenziali, provider auth |
-| [progetto.md](docs/progetto.md) | Selezione progetto attivo |
-| [timer.md](docs/timer.md) | Timer start/stop, registrazione manuale, conferma |
-| [timesheet-oggi.md](docs/timesheet-oggi.md) | Vista registrazioni giornaliere |
-| [settimana.md](docs/settimana.md) | Griglia settimanale, navigazione, parsing dati |
-| [api-client.md](docs/api-client.md) | Client HTTP, endpoint, gestione errori |
-| [modelli.md](docs/modelli.md) | Modelli dati (Project, TimesheetEntry, TimerStatus, …) |
-| [tray-manager.md](docs/tray-manager.md) | Icona menubar, posizionamento, effetto vetro |
+| Sezione | Contenuto |
+|---------|-----------|
+| [docs/tecnica/](docs/tecnica/README.md) | Architettura, stato Riverpod, autenticazione, API client, modelli, integrazione macOS, build e release, debito tecnico |
+| [docs/funzionale/](docs/funzionale/README.md) | Accesso, progetti, timer, registrazione manuale, oggi, settimana, menubar |
+| [docs/archivio/](docs/archivio/README.md) | Documentazione storica (read-only) |
 
 ## Stack
 

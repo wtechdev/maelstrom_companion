@@ -75,6 +75,15 @@ Formato basato su [Keep a Changelog](https://keepachangelog.com/it/1.0.0/).
 
 ---
 
+## [1.1.0] — 2026-12-08
+
+### Documentazione
+- **Nuova documentazione in formato Flow**: `docs/README.md`, `docs/INDEX.md`, 8 capitoli tecnici in `docs/tecnica/`, 7 schede funzionali in `docs/funzionale/`, template in `docs/templates/`
+- **Archivio**: i 10 documenti precedenti di `docs/` spostati in `docs/archivio/deprecati/`, il piano `ai_tmp/plan_ui.md` in `docs/archivio/piani/`
+- README di root aggiornato con i nuovi link alla documentazione
+
+---
+
 ## [1.0.0] — 2026-03-23
 
 ### Aggiunto
